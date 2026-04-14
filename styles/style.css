@@ -1,0 +1,89 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Source Sans 3", sans-serif;
+}
+
+.container {
+  width: 375px;
+  margin: 0 auto;
+  height: 100%;
+}
+
+header {
+  height: 67px;
+  padding: 0;
+}
+
+section {
+  padding: 10px 0;
+}
+
+.author {
+  display: flex;
+  align-items: center;
+}
+
+.header__panel {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 100%;
+  border-bottom: 1px solid #c6c6c6;
+}
+
+.header__logo {
+  height: 50px;
+}
+
+.header__user-img {
+  border-radius: 200px;
+  height: 34px;
+}
+
+.avatar__author {
+  border-radius: 200px;
+  height: 34px;
+  margin-right: 10px;
+}
+
+.post__img {
+  width: 100%;
+  margin: 10px 0 15px 0;
+}
+
+.button__panel {
+  display: flex;
+  margin-bottom: 15px;
+}
+
+.button__panel img {
+  width: 23px;
+  margin: 0 10px;
+}
+
+.likes__number {
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+.username {
+  font-weight: bold;
+}
+
+.post__spacing {
+  background-color: #ededed;
+  height: 10px;
+}
+
+.author__name {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+p {
+  line-height: 1;
+}
