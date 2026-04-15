@@ -52,7 +52,9 @@ section {
 
 .post__img {
   width: 100%;
-  margin: 10px 0 15px 0;
+  margin: 10px 0 10px 0;
+  cursor: pointer;
+  transition: 0.2s;
 }
 
 .button__panel {
@@ -76,7 +78,7 @@ section {
 
 .post__spacing {
   background-color: #ededed;
-  height: 10px;
+  height: 30px;
 }
 
 .author__name {
@@ -86,4 +88,9 @@ section {
 
 p {
   line-height: 1;
+}
+
+.like__btn {
+  cursor: pointer;
+  transition: 0.2s;
 }
